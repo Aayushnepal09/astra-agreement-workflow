@@ -3,9 +3,8 @@ Copyright (c) 2026 Aayushnepal09. All rights reserved.
 Astra — agreement preparation and signing
 
 This software, including its source code, design, user interface, documentation,
-screenshots and other materials in this repository (the "Work"), was created as a
-work sample for a job application to Astra AI. It is shared only so that the
-hiring team can review the author's work.
+screenshots and other materials in this repository (the "Work"), is shared
+publicly as an example of the author's work.
 
 These terms cover all versions of the Work, including all past, current and
 future versions, releases, branches, tags, historical commits, copies and
@@ -15,14 +14,13 @@ of it, to the extent the author holds the applicable rights.
 
 1. Permitted use
 
-   Astra AI and the people it involves in evaluating this application may view,
-   run, test and assess the Work, privately and only for the purpose of
-   evaluating the author's application. This permission ends when the hiring
-   process ends.
+   Anyone may view the public repository and make a local copy to run, test and
+   assess the Work privately for portfolio evaluation.
 
 2. Not permitted without the author's prior written permission
 
-   - copying, reproducing or recreating the Work, in whole or in part;
+   - copying, reproducing or recreating the Work, in whole or in part, beyond
+     the permission in section 1;
    - modifying it or creating derivative works based on it;
    - publishing, distributing, sublicensing or sharing it with anyone outside
      the purpose in section 1;

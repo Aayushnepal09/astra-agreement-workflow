@@ -1,12 +1,12 @@
-# Astra
+# Astra Agreement Workflow
 
-Get your standard client agreement signed on every job, without the manual back-and-forth. Upload the agreement once, mark where each party fills in and signs, then send it to every new client in a couple of clicks.
+Astra is a Django portfolio project for preparing reusable client agreements, collecting signatures, and tracking each agreement through completion. Upload a PDF or Word document, place the fields once, and reuse the published template across clients and jobs.
 
 ![Company overview: what needs attention, counts by status, and the steps from agreement to signed](docs/images/1-overview.png)
 
-## Try it in 5 minutes
+## Walk through the demo
 
-You need the company login from the submission form and any agreement as a PDF or Word (DOCX) file, up to 10 MiB and 50 pages.
+Follow [Run locally](#run-locally-windows-powershell) to create a company login. Use a sample agreement as a PDF or Word (DOCX) file, up to 10 MiB and 50 pages.
 
 > **Demo mode:** no emails are sent. When you send an agreement, a pop-up shows the client's signing link and access code (normally they would be emailed), and you open them yourself to act as the client. The link and code work for 24 hours and can be reused in that time.
 
@@ -88,4 +88,4 @@ Behaviour, limits and design notes for every feature are in [`docs/details.md`](
 
 ## License
 
-All rights reserved, across all versions, releases, branches, tags and historical commits. This project is a work sample made for a job application to Astra AI. It may be viewed, run and tested only to evaluate that application. Any other use, copying, recreation, modification, publication, distribution or reuse of any part requires the author's prior written permission, subject to the exceptions in [LICENSE](LICENSE). This is not an open-source license.
+Copyright (c) 2026 Aayushnepal09. All rights reserved. You may view the public repository and run a local copy to evaluate the portfolio project. See [LICENSE](LICENSE) for the full terms.
